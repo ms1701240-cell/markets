@@ -1,0 +1,84 @@
+.content {
+  position: relative;
+  z-index: 1;
+}
+.m{
+  margin-top: 250px;
+}
+
+.hc{
+  min-height: 100dvh;
+  
+}
+.fontback{
+    font-size: 63px;
+    animation: move 3s ease-in-out forwards;
+    display: inline-block;
+
+}
+@keyframes move {
+    0%{
+        opacity: 0;
+        transform: scale(0.5);
+        filter: blur(10px);
+    }
+    
+    100%{
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0px);
+    }
+}
+.img{
+  color: black;
+  mix-blend-mode: screen;
+  width: 100%;
+}
+/* في ملف App.css أو index.css */
+#tsparticles {
+    position: absolute; /* عشان تتحرك جوه الـ Background بس */
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0; /* تبقى ورا الكلام */
+}
+
+/* تأكد إن الـ container اللي شايل الـ Background واخد position: relative */
+.hc {
+    position: relative;
+    overflow: hidden; /* عشان النقط متطلعش برا الجزء ده */
+    min-height: 100dvh;
+}
+.size{
+  height: 80dvh;
+}
+.bgk{
+  background-color: rgb(31, 30, 30);
+  
+}
+.card{
+transition: all 0.3s ease-in-out;
+border: 1px solid transparent;
+}
+.card:hover{
+  transform: translateY(-10px);
+  border-color: brown;
+  box-shadow: 0 10px 20px rgba(220, 53, 69, 0.2)
+}
+.section-title{
+  background: linear-gradient(45deg, #dc3545, #900c1c); /* تدرج لوني فخم */
+  border-radius: 50px; /* زوايا دائرية بالكامل */
+  padding: 10px 30px;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.3); /* ظل أحمر خفيف */
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.bk{
+ min-height: 35vh;
+}
+.foot{
+  background-color: rgb(131, 45, 45);
+  min-height: 50dvh;
+  border: 4px solid black;
+}
